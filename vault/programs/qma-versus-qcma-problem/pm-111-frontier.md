@@ -4,7 +4,7 @@ type: step
 program: "qma-versus-qcma-problem"
 title: "Map barriers, subcases & attack frontier for QMA versus QCMA Problem"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/qma-versus-qcma-problem/#step-pm-111-frontier"
 tags:
   - agihome/step
   - agihome/program/qma-versus-qcma-problem
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for QMA versus QCMA Problem
 
-Program: [[programs/qma-versus-qcma-problem/index|QMA versus QCMA Problem]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/qma-versus-qcma-problem/index|QMA versus QCMA Problem]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 
