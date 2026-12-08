@@ -26,7 +26,8 @@ Determine whether QMA=QCMA: does every language decidable by a polynomial-time q
 ## Steps
 
 - [[programs/qma-versus-qcma-problem/pm-111-formalize|Formalize QMA versus QCMA Problem in Lean 4]] `verified` · w20
-- [[programs/qma-versus-qcma-problem/pm-111-frontier|Map barriers, subcases & attack frontier for QMA versus QCMA Problem]] `open` · w30
+- [[programs/qma-versus-qcma-problem/pm-111-frontier|Map barriers, subcases & attack frontier for QMA versus QCMA Problem]] `verified` · w30
+- [[programs/qma-versus-qcma-problem/task_2ddc5bca2cc828aa|Prove the logarithmic-block product witness simulation in QCMA]] `verified` · w10
 
 <!-- agihome:end -->
 
